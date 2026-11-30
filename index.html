@@ -1,112 +1,143 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sizon Study | تطبيق أكاديمي للدراسة بذكاء</title>
-  <meta name="description" content="Sizon Study: تطبيق أكاديمي يساعد الطلاب على الدراسة بذكاء وتنظيم جداولهم اليومية. حمّل التطبيق وتابع آخر التحديثات عبر تيليجرام.">
-  <link rel="canonical" href="https://sizonstudy.github.io/">
-  <link rel="icon" type="image/png" sizes="192x192" href="/favicon.png">
-  <link rel="apple-touch-icon" href="/favicon.png">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eaglegram | Connect, share, focus</title>
+<meta name="description" content="Sizon Study is now Eaglegram: a social network with private messaging, an AI assistant, and the focus tools you already love.">
+<link rel="icon" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --sky:#EDF1F5; --ink:#101C33; --muted:#4A5A75; --line:#C9D3E0;
+  --night:#0F1D3A; --gold:#F0A52B; --gold-deep:#B97508; --tg:#229ED9;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:Figtree,system-ui,"Segoe UI",Tahoma,Arial,sans-serif;background:var(--sky);color:var(--ink);line-height:1.7;font-size:18px;-webkit-font-smoothing:antialiased}
+html.translated-rtl body{direction:rtl}
+h1,h2,h3{font-family:"Bricolage Grotesque",Figtree,system-ui,sans-serif;line-height:1.1;letter-spacing:-.02em}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{width:min(100% - 40px,720px);margin-inline:auto}
 
-  <meta property="og:site_name" content="Sizon Study">
-  <meta property="og:title" content="Sizon Study | تطبيق أكاديمي للدراسة بذكاء">
-  <meta property="og:description" content="تطبيق أكاديمي يساعد الطلاب على الدراسة بذكاء وتنظيم جداولهم اليومية.">
-  <meta property="og:image" content="https://sizonstudy.github.io/logo.png">
-  <meta property="og:url" content="https://sizonstudy.github.io/">
+/* top bar */
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 0}
+.brand{display:flex;align-items:center;gap:10px;font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:1.15rem;text-decoration:none}
+.brand img{width:38px;height:38px;border-radius:10px;object-fit:contain}
+#google_translate_element{min-height:32px}
+.goog-te-gadget{font-size:0!important}
+.goog-te-gadget .goog-te-combo{font:500 14px Figtree,sans-serif;padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink)}
+.goog-te-banner-frame,.skiptranslate>iframe{display:none!important}
+body{top:0!important}
 
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "WebSite",
-        "@id": "https://sizonstudy.github.io/#website",
-        "name": "Sizon Study",
-        "alternateName": ["SizonStudy"],
-        "url": "https://sizonstudy.github.io/",
-        "inLanguage": "ar"
-      },
-      {
-        "@type": "Organization",
-        "@id": "https://sizonstudy.github.io/#org",
-        "name": "Sizon Study",
-        "url": "https://sizonstudy.github.io/",
-        "logo": "https://sizonstudy.github.io/logo.png",
-        "description": "تطبيق أكاديمي يساعد الطلاب على الدراسة بذكاء وتنظيم جداولهم اليومية.",
-        "sameAs": [
-          "https://t.me/sizoniq",
-          "https://www.facebook.com/share/1JFRv6NQMt/",
-          "https://youtube.com/@sizonstudy",
-          "https://www.instagram.com/sizonstudy"
-        ]
-      }
-    ]
-  }
-  </script>
+/* hero */
+.hero{padding:56px 0 64px}
+.hero img.logo{width:96px;height:96px;object-fit:contain;margin-bottom:28px}
+.hero h1{font-size:clamp(2.8rem,10vw,5.2rem);font-weight:800}
+.hero p.lede{margin-top:20px;font-size:1.3rem;color:var(--muted);max-width:34ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;margin-top:32px;padding:16px 30px;border-radius:14px;background:var(--tg);color:#fff;font-weight:600;font-size:1.1rem;text-decoration:none;box-shadow:0 10px 24px -10px var(--tg);transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:22px;height:22px;fill:#fff}
 
-  <!-- ضع هنا وسم التحقق من Google Search Console بعد ما يعطيك ياه، مثال: -->
-  <!-- <meta name="google-site-verification" content="XXXXXXXX" /> -->
+/* article */
+article{padding:8px 0 72px}
+article h2{font-size:clamp(1.7rem,5vw,2.3rem);margin:56px 0 16px;font-weight:800}
+article p{margin-top:16px;max-width:62ch}
+.pull{margin:40px 0;padding-inline-start:22px;border-inline-start:5px solid var(--gold);font-family:"Bricolage Grotesque",sans-serif;font-weight:600;font-size:1.5rem;line-height:1.3}
+dl{margin-top:24px;border-top:1px solid var(--line)}
+dl div{padding:18px 0;border-bottom:1px solid var(--line)}
+dt{font-weight:600;font-size:1.1rem}
+dd{color:var(--muted);margin:2px 0 0;font-size:1rem}
+.new{display:inline-block;margin-inline-start:8px;padding:1px 9px;border-radius:99px;background:var(--gold);color:var(--night);font-size:.75rem;font-weight:600;vertical-align:middle}
 
-  <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      min-height: 100vh;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      background: #ffffff;
-      color: #1e293b;
-      font-family: "Segoe UI", Tahoma, Arial, sans-serif;
-      text-align: center;
-      padding: 24px;
-    }
-    main { width: 100%; max-width: 420px; }
-    .logo { width: 170px; height: 170px; object-fit: contain; margin-bottom: 4px; }
-    h1 { font-size: 1.9rem; margin-bottom: 10px; }
-    .tagline { color: #64748b; font-size: 1.05rem; line-height: 1.9; margin-bottom: 30px; }
+/* what stays */
+.stay{background:var(--night);color:#E8EEF8;padding:56px 0}
+.stay h2{margin-top:0;color:#fff}
+.stay p{max-width:62ch;margin-top:16px;color:#C5D0E4}
+.stay strong{color:var(--gold)}
 
-    .links { display: flex; flex-direction: column; gap: 14px; }
-    .btn {
-      display: block;
-      padding: 14px 20px;
-      border-radius: 14px;
-      color: #fff;
-      text-decoration: none;
-      transition: transform .15s, opacity .15s;
-    }
-    .btn:hover { transform: translateY(-2px); opacity: .92; }
-    .btn strong { display: block; font-size: 1.1rem; }
-    .btn span { display: block; font-size: .88rem; opacity: .95; margin-top: 2px; }
-
-    .telegram  { background: #229ed9; padding: 18px 20px; box-shadow: 0 6px 18px rgba(34,158,217,.35); }
-    .telegram strong { font-size: 1.2rem; }
-    .youtube   { background: #ff0000; }
-    .facebook  { background: #1877f2; }
-    .instagram { background: linear-gradient(45deg, #f58529, #dd2a7b, #8134af); }
-  </style>
+.cta{padding:72px 0 56px;text-align:start}
+.cta h2{font-size:clamp(1.8rem,6vw,2.6rem);font-weight:800}
+footer{padding:24px 0 40px;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
 </head>
 <body>
-  <main>
-    <img class="logo" src="logo.png" alt="شعار Sizon Study">
-    <h1>أهلاً بك في Sizon Study</h1>
-    <p class="tagline">تطبيق أكاديمي يساعد الطلاب على الدراسة بذكاء وتنظيم جداولهم اليومية</p>
 
-    <div class="links">
-      <a class="btn telegram" href="https://t.me/sizoniq" target="_blank" rel="noopener">
-        <strong>تيليجرام</strong>
-        <span>حمّل التطبيق وتابع آخر التحديثات</span>
-      </a>
-      <a class="btn youtube" href="https://youtube.com/@sizonstudy?si=qtdKzxIIWChyL9rL" target="_blank" rel="noopener">
-        <strong>يوتيوب</strong>
-      </a>
-      <a class="btn facebook" href="https://www.facebook.com/share/1JFRv6NQMt/" target="_blank" rel="noopener">
-        <strong>فيسبوك</strong>
-      </a>
-      <a class="btn instagram" href="https://www.instagram.com/sizonstudy?cplk=Y3dpd2N6Mng2dWY5" target="_blank" rel="noopener">
-        <strong>انستجرام</strong>
-      </a>
-    </div>
-  </main>
+<div class="wrap">
+  <div class="bar">
+    <a class="brand" href="#"><img src="logo.png" alt="Eaglegram logo">Eaglegram</a>
+    <div id="google_translate_element"></div>
+  </div>
+
+  <header class="hero">
+    <img class="logo" src="logo.png" alt="">
+    <h1>Eaglegram</h1>
+    <p class="lede">Formerly Sizon Study. Now a place to connect, share, and focus.</p>
+    <a class="btn" href="https://t.me/Eaglegram_app" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.8 15.6l-.4 4.1c.6 0 .9-.3 1.2-.6l2.9-2.7 6 4.4c1.1.6 1.9.3 2.2-1L23.9 3.9c.4-1.6-.6-2.2-1.6-1.8L1.2 10.2c-1.5.6-1.5 1.5-.3 1.9l5.4 1.7 12.5-7.9c.6-.4 1.1-.2.7.2z"/></svg>
+      Join us on Telegram
+    </a>
+  </header>
+</div>
+
+<div class="wrap">
+<article>
+  <h2>A new name for a bigger vision</h2>
+  <p>Sizon Study began with a simple goal: help students study with focus and organize their day. It did that well. But as the community grew, so did what people expected from it. They wanted more than a timer. They wanted a place to talk, to share, and to be heard.</p>
+  <p>So we made a decision. The app is now <strong>Eaglegram</strong>, with a new name, a new emblem, and a new link. The old name described one feature. The new name describes a direction.</p>
+
+  <p class="pull">An eagle sees further, flies higher, and does not follow the flock.</p>
+
+  <p>This change keeps the app future-proof and in step with the world around it. Today's users expect a platform that is social, private, and smart. Eaglegram is built to be exactly that.</p>
+
+  <h2>What's new in Eaglegram</h2>
+  <dl>
+    <div><dt>Social networking <span class="new">New</span></dt><dd>Follow people, build your circle, and be part of a living community.</dd></div>
+    <div><dt>Express your ideas <span class="new">New</span></dt><dd>Share your thoughts, questions, and opinions with others in your own voice.</dd></div>
+    <div><dt>Private messages <span class="new">New</span></dt><dd>Talk one-to-one, quickly and directly, inside the app.</dd></div>
+    <div><dt>Privacy and security <span class="new">New</span></dt><dd>Your data and your conversations are protected. Trust is the foundation of everything we add.</dd></div>
+    <div><dt>AI assistant, first version <span class="new">New</span></dt><dd>A smart helper to answer questions, explain ideas, and save you time. This is only the first release, and it will keep improving.</dd></div>
+  </dl>
+
+</article>
+</div>
+
+<section class="stay">
+  <div class="wrap">
+    <h2>What you loved is still here</h2>
+    <p>Eaglegram did not leave its roots behind. The <strong>Focus</strong> tools that students relied on are still part of the app: the study timer, the points you earn for every session, your daily streak, and your level as you grow.</p>
+    <p>The <strong>study tools</strong> that help you stay organized are staying too. Eaglegram is now a social network, and it is still a place where you get things done.</p>
+
+    <h2 style="margin-top:48px">What we removed</h2>
+    <p>To keep things simple, we removed the YouTube, Facebook, and Instagram pages. <strong>Telegram</strong> is now our one official home for updates and support. We also removed the invite-a-friend study page, as social features now take its place.</p>
+  </div>
+</section>
+
+<div class="wrap">
+  <section class="cta">
+    <h2>Fly with us</h2>
+    <p style="margin-top:12px;color:var(--muted)">Join the Eaglegram channel on Telegram and be first to know what comes next.</p>
+    <a class="btn" href="https://t.me/Eaglegram_app" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.8 15.6l-.4 4.1c.6 0 .9-.3 1.2-.6l2.9-2.7 6 4.4c1.1.6 1.9.3 2.2-1L23.9 3.9c.4-1.6-.6-2.2-1.6-1.8L1.2 10.2c-1.5.6-1.5 1.5-.3 1.9l5.4 1.7 12.5-7.9c.6-.4 1.1-.2.7.2z"/></svg>
+      Open Telegram
+    </a>
+  </section>
+  <footer>&copy; 2026 Eaglegram. All rights reserved.</footer>
+</div>
+
+<script>
+function googleTranslateElementInit(){
+  new google.translate.TranslateElement({
+    pageLanguage:'en',
+    includedLanguages:'ar,ur,en',
+    layout:google.translate.TranslateElement.InlineLayout.SIMPLE
+  },'google_translate_element');
+}
+</script>
+<script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
 </body>
 </html>
